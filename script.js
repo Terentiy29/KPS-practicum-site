@@ -5,7 +5,7 @@ const products = [
 ];
 
 let cart = [];
-const CART_STORAGE_KEY = "cart";
+const CART_STORAGE_KEY = "photomir_cart";
 
 const productCards = document.querySelectorAll(".product-card");
 const addButtons = document.querySelectorAll(".add-to-cart");
@@ -26,7 +26,8 @@ const loadCartFromStorage = () => {
   }
 
   try {
-    cart = JSON.parse(savedCart);
+    const parsedCart = JSON.parse(savedCart);
+    cart = Array.isArray(parsedCart) ? parsedCart : [];
   } catch (error) {
     cart = [];
   }
