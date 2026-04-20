@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ФотоМир - Каталог</title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul class="menu-list">
+        <li><a class="menu-link" href="index.html">Главная</a></li>
+        <li><a class="menu-link" href="catalog.html">Каталог</a></li>
+      </ul>
+    </nav>
+    <hr>
+  </header>
+
+  <main>
+    <h1>Каталог</h1>
+    <section class="filter-panel">
+      <label for="category-filter">Фильтр по категории:</label>
+      <select id="category-filter">
+        <option value="all">Все товары</option>
+        <option value="beginner">Для начинающих</option>
+        <option value="travel">Для путешествий</option>
+        <option value="pro">Профессиональные</option>
+      </select>
+    </section>
+
+    <section class="product-list">
+      <article class="product-card" data-id="alpha" data-category="beginner">
+        <img src="images/thumbs/camera_alpha_thumb.svg" alt="Миниатюра фотокамеры Camera Alpha" width="220" height="140">
+        <p><a href="camera-alpha.html">Камера Alpha - подробное описание</a></p>
+        <p>Цена: 39990 руб.</p>
+        <button type="button" class="add-to-cart" data-id="alpha">Добавить в корзину</button>
+      </article>
+
+      <article class="product-card" data-id="sky" data-category="travel">
+        <img src="images/thumbs/camera_sky_thumb.svg" alt="Миниатюра фотокамеры Camera Sky" width="220" height="140">
+        <p><a href="camera-alpha.html">Камера Sky - подробное описание</a></p>
+        <p>Цена: 45990 руб.</p>
+        <button type="button" class="add-to-cart" data-id="sky">Добавить в корзину</button>
+      </article>
+
+      <article class="product-card" data-id="night" data-category="pro">
+        <img src="images/thumbs/camera_night_thumb.svg" alt="Миниатюра фотокамеры Camera Night" width="220" height="140">
+        <p><a href="camera-alpha.html">Камера Night - подробное описание</a></p>
+        <p>Цена: 62990 руб.</p>
+        <button type="button" class="add-to-cart" data-id="night">Добавить в корзину</button>
+      </article>
+    </section>
+
+    <section class="cart-panel">
+      <h2>Корзина</h2>
+      <ul id="cart-items"></ul>
+      <p id="cart-total">Итого: 0 руб.</p>
+      <button type="button" id="clear-cart">Очистить корзину</button>
+      <button type="button" id="pay-cart">Оплатить</button>
+    </section>
+  </main>
+
+  <footer>
+    <hr>
+    <p>&copy; Все права защищены</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
